@@ -1,0 +1,9 @@
+## Compilación
+bin/
+obj/
+.vs/
+*.user
+*.suo
+
+## Datos locales generados al ejecutar
+*.tmp
